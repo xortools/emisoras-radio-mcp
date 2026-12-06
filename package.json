@@ -13,7 +13,10 @@
     "dist",
     "README.md",
     "LICENSE",
-    "server.json"
+    "server.json",
+    "plugin.json",
+    "mcp.json",
+    "skills"
   ],
   "homepage": "https://calculadorasonline.com/emisoras-de-radio-online/",
   "repository": {

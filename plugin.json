@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "emisoras-radio-mcp",
+  "version": "1.0.0",
+  "description": "Search live worldwide radio stations, countries, genres, and real-time ICY now-playing track metadata.",
+  "author": {
+    "name": "XorTools",
+    "url": "https://calculadorasonline.com/emisoras-de-radio-online/"
+  },
+  "license": "MIT",
+  "keywords": [
+    "radio",
+    "online-radio",
+    "live-radio",
+    "mcp",
+    "radio-browser",
+    "music"
+  ]
+}
