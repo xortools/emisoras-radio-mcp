@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.xortools/emisoras-radio-mcp",
+  "description": "Discover, filter, and inspect live worldwide radio stations, genres, countries, and ICY now-playing track metadata.",
+  "repository": {
+    "url": "https://github.com/xortools/emisoras-radio-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "emisoras-radio-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "emisoras-radio-mcp",
+  "version": "1.0.0",
+  "description": "MCP server to discover, search, and inspect live worldwide radio stations, genres, countries, and ICY now-playing track metadata.",
+  "mcpName": "io.github.xortools/emisoras-radio-mcp",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "emisoras-radio-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "homepage": "https://calculadorasonline.com/emisoras-de-radio-online/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xortools/emisoras-radio-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xortools/emisoras-radio-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "radio",
+    "online-radio",
+    "live-radio",
+    "emisoras-de-radio",
+    "radio-browser",
+    "streaming",
+    "music",
+    "icy-metadata"
+  ],
+  "scripts": {
+    "build": "tsc && node -e \"import('node:fs').then(fs=>fs.chmodSync('dist/index.js',0o755))\"",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/index.js"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
